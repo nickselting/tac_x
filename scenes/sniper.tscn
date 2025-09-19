@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://be8jpo3jqstoj"]
+
+[ext_resource type="Texture2D" uid="uid://bx2qua2txekm2" path="res://sprites/sniper/Base.png" id="1_uyybc"]
+[ext_resource type="Script" uid="uid://ceque2t888w81" path="res://scripts/sniper.gd" id="1_wwo37"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wwo37"]
+
+[node name="Sniper" type="CharacterBody2D"]
+script = ExtResource("1_wwo37")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_uyybc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_wwo37")
