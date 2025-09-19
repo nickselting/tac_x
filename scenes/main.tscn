@@ -113,3 +113,9 @@ drag_left_margin = 0.0
 drag_top_margin = 0.0
 drag_right_margin = 0.0
 drag_bottom_margin = 0.0
+
+[node name="Sniper" parent="." instance=ExtResource("2_0wfyh")]
+position = Vector2(439, 482)
+
+[node name="Sniper2" parent="." instance=ExtResource("2_0wfyh")]
+position = Vector2(614, 476)
